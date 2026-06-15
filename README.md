@@ -1,4 +1,14 @@
-## Hi there 👋
+
+Je suis Thomas, un étudiant en 2eme année à **Polytech Grenoble** en Informatique et Mathématiques.
+
+[![Linkedin Badge](https://img.shields.io/badge/-LinkedIn-0e76a8?style=flat-square&logo=Linkedin&logoColor=white)](https://www.linkedin.com/in/thomas-belly-bb2999416/)
+
+Voici les langages que j'ai appris jusqu'à présent organisés par domaine d'application : 
+- **Logiciel & Algorithmique pure :** C#, Python, OCaml 
+- **Analyse de Données & Mathématiques :** Python, R 
+- **Développement Web :** JavaScript 
+- **Système & Automatisation :** Bash
+
 
 <!--
 **Thomas-Belly/Thomas-Belly** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
